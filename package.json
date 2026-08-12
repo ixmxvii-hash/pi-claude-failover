@@ -1,0 +1,26 @@
+{
+  "name": "oauth-failover",
+  "version": "0.2.0",
+  "description": "Rotate between multiple accounts on any OAuth/subscription provider in pi (Claude Pro/Max, ChatGPT/Codex, xAI, ...)",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "oauth",
+    "subscription",
+    "failover",
+    "claude",
+    "anthropic",
+    "chatgpt",
+    "codex",
+    "xai"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/oauth-failover.ts"
+    ]
+  }
+}
